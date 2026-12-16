@@ -7,9 +7,12 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
+from datetime import date
+
+
 project = 'Extreme PBR'
-copyright = '2019-2026, Andrea Donati'
-author = 'Andrea Donati'
+copyright = f'{date.today().year}, Extreme Addons - VAT: IT03746390123'
+author = 'Andrew_D'
 release = '4.2.106'
 
 import os, sys
