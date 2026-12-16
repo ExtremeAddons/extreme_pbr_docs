@@ -27,8 +27,10 @@ sys.path.append(os.path.relpath(os.path.dirname(__file__)))
 
 from convert_json_updates_to_rst import update_changelog
 from create_material_list import generate_exa_libraries_page, make_material_list
+from replace_youtube_iframes import replace_youtube_iframes
 
 update_changelog()
+replace_youtube_iframes()
 # generate_exa_libraries_page()
 make_material_list()
 
