@@ -6,6 +6,13 @@ Installation
 
 **We highly recommend using Blender 4.2 or higher!**
 
+.. important::
+
+        **macOS Users Note**
+
+        Safari often extracts **.exapack** files or forces a **.zip** extension upon download. Download the file using Chrome or Firefox to keep it intact. If you already have a **.zip** file, open Get Info in Finder (or use Terminal) to remove the **.zip** extension so it ends strictly in **.exapack**.
+
+
 This chapter is dedicated to the installation of the addon. If you have already installed the addon and want to
 update it, you can go to the chapter :ref:`update_only_the_addon`
 
